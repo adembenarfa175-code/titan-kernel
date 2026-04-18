@@ -1,0 +1,16 @@
+TITAN CORE AND DIAGNOSTICS
+M: Adem <adem@titan-project.js.org>
+S: Maintained
+W: https://github.com/adembenarfa175-code/titan-kernel
+C: irc://freenode/#titan-kernel
+F: init/main.c
+F: kernel/panic.c
+F: Documentation/titan.rst
+
+THE REST
+M: Linus Torvalds <torvalds@linux-foundation.org>
+L: linux-kernel@vger.kernel.org
+S: Buried alive in digital interrupts
+F: *
+F: */
+
